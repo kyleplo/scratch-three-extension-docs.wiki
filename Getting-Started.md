@@ -22,5 +22,7 @@ Now, in the object, add the following properties:
 - `iconURI` - URL of extension icon - should be PNG - can be data URI
 - `docsURI` - URL of extension documentation
 
-
-### What next?
+At the end of the file, add:
+```javascript
+Scratch.extensions.register(new MyExtension());
+```
