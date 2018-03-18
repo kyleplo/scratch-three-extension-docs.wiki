@@ -15,7 +15,7 @@ Return the result.
 **Example:**
 ```javascript
 ExampleExtension.prototype.prompt = function () {
-return pronpt("Prompt from extension:");
+return prompt("Prompt from extension:");
 };
 ```
 ### Boolean
