@@ -46,4 +46,4 @@ Scopes are the places a block appears.
 
 Some extensions can also create scopes - scopes will be `extensionId.ScopeName`
 
-To create a scope, add the `targetTypes` array to your extension's object, and use strings to name each scope. This lets extension have their own "sprite" that extension blocks can run on. See https://ericrosenbaum.github.io/scratch-gui/ if you don't get it.
+To create a scope, add the `targetTypes` array to your extension's object, and use strings to name each scope. This lets extension have their own "sprite" that extension blocks can run on. This feature may not be in the final version of Scratch 3.0.
