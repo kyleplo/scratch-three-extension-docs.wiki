@@ -11,18 +11,18 @@ Here are the properties of a block object:
 - `arguments` - Object of arguments - See [arguments](#arguments)
 
 **Optional:**
-- `func` - The name of the function used to generate code for the block - opcode is used is not defined - See 
+- `func` - The name of the function used to generate code for the block - opcode is used if not defined
 - `filter` - Array of places the block should appear - See [scopes](#scopes)
 - `branchCount` - How many openings a conditional block should have
 - `isTerminal` - Is this block meant to be the last block in the script - like "stop all"
 
 ### Types
 Block type values are:
-- `Scratch.BlockType.COMMAND` - stack block
-- `Scratch.BlockType.REPORTER` - reporter block
-- `Scratch.BlockType.BOOLEAN` - boolean (true/false) block
-- `Scratch.BlockType.HAT` - hat block
-- `Scratch.BlockType.CONDITIONAL` - conditional block
+- `BlockType.COMMAND` - stack block
+- `BlockType.REPORTER` - reporter block
+- `BlockType.BOOLEAN` - boolean (true/false) block
+- `BlockType.HAT` - hat block
+- `BlockType.CONDITIONAL` - conditional block
 
 ### Content
 Block content is formatted as a string. Arguments are in all-caps and in [SQUARE_BRACKETS].
@@ -32,9 +32,10 @@ Block content is formatted as a string. Arguments are in all-caps and in [SQUARE
 ### Arguments
 Arguments are properties of the `arguments` object. Each one has it's own object. Argument names must be in all-caps.
 
-Argument objects have two properties:
-- `type` - Like block types, but prefixed by `Scratch.ArgumentType.` and can be STRING, NUMBER or BOOLEAN.
+Argument objects have three properties:
+- `type` - Like block types, but prefixed by `ArgumentType.` and can be STRING, NUMBER or BOOLEAN.
 - `defaultValue` - Default value of argument - use proper data type
+- `menu` - See the menus page
 
 ### Scopes
 
@@ -47,3 +48,5 @@ Scopes are the places a block appears.
 Some extensions can also create scopes - scopes will be `extensionId.ScopeName`
 
 To create a scope, add the `targetTypes` array to your extension's object, and use strings to name each scope. This lets extension have their own "sprite" that extension blocks can run on. This feature may not be in the final version of Scratch 3.0.
+
+Creating custom scopes will probably not be in Scratch 3.0
