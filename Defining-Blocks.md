@@ -54,3 +54,5 @@ ExampleExtension.prototype.alert = function (args) {
 alert(args.TEXT);
 };
 ```
+## Doing stuff with Scratch
+Blocks are also passed a second paramater, which contains useful code to do things such as move sprites. There are not good docs for this, but [this](https://github.com/LLK/scratch-vm/tree/develop/src/blocks) might help.
