@@ -30,4 +30,10 @@ Outside the object:
 ExampleExtension.prototype.myFunction = function (){return [{value: "valueToBePassedToScript",text: "Human-readable text in block"},"This will be used for both"]}
 ```
 ### Adding menus to blocks
-> I have absolutely no idea how to do this yet. Let me know in the issues if you do.
+When defining the block’s paramaters, use the string menu property:
+```javascript
+ MENU: {
+   type: ArgumentType.STRING,
+   menu: 'menu name'
+           }
+```
