@@ -1,1 +1,1 @@
-Welcome to the scratch-three-extension-docs wiki!
+Start on the [Getting Started](Getting-Started) page.
