@@ -33,9 +33,9 @@ Block content is formatted as a string. Arguments are in all-caps and in [SQUARE
 Arguments are properties of the `arguments` object. Each one has it's own object. Argument names must be in all-caps.
 
 Argument objects have three properties:
-- `type` - Like block types, but prefixed by `ArgumentType.` and can be STRING, NUMBER or BOOLEAN. Even if this is a dropdown menu, you must provide a type. This can depend on the menu type. See [the menus page](/Dropdown-Menus)
+- `type` - Like block types, but prefixed by `ArgumentType.` and can be STRING, NUMBER or BOOLEAN. Even if this is a dropdown menu, you must provide a type. This can depend on the menu type. See [the menus page](Dropdown-Menus)
 - `defaultValue` - Default value of argument - use proper data type
-- `menu` - See [the menus page](/Dropdown-Menus)
+- `menu` - See [the menus page](Dropdown-Menus)
 
 ### Scopes
 
