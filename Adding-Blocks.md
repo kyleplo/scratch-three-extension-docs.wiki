@@ -15,6 +15,7 @@ Here are the properties of a block object:
 - `filter` - Array of places the block should appear - See [scopes](#scopes)
 - `branchCount` - How many openings a conditional block should have
 - `isTerminal` - Is this block meant to be the last block in the script - like "stop all"
+- `hideFromPalette` - Should the block be hidden from the block palette. Used for old blocks.
 
 ### Types
 Block type values are:
